@@ -1,6 +1,6 @@
 # Personal Portfolio with an Admin Dashboard
 
-A personal portfolio website built with Laravel, Vue.js, and Inertia.js. The project is designed to showcase personal information, skills, education, and projects, with an admin dashboard for managing portfolio projects.
+A personal portfolio website built using Laravel, Vue.js, and Inertia.js. It showcases personal information, skills, education, and projects, with an admin dashboard that allows the authorized portfolio owner to manage projects.
 
 ## Project Information
 
@@ -11,11 +11,12 @@ A personal portfolio website built with Laravel, Vue.js, and Inertia.js. The pro
 
 ## Technologies Used
 
-- Laravel
-- Vue.js
+- Laravel 13
+- Vue.js 3
 - Inertia.js
 - TypeScript
 - Tailwind CSS
+- FormKit
 - PHP
 - MySQL / SQLite
 - Vite
@@ -24,11 +25,14 @@ A personal portfolio website built with Laravel, Vue.js, and Inertia.js. The pro
 
 - Personal profile and introduction
 - Skills and education sections
-- Portfolio project showcase
-- Responsive layout for desktop and mobile devices
+- Dynamic portfolio project showcase
+- Responsive desktop and mobile layout
 - User authentication
-- Owner authorization for project management
-- Project management functionality
+- Owner-only authorization for project management
+- Add, edit, and delete portfolio projects
+- Database-connected project records
+- FormKit client-side form validation
+- Laravel Form Requests for server-side validation
 
 ## Installation and Setup
 
@@ -73,42 +77,56 @@ Configure your database settings in the `.env` file.
 php artisan migrate
 ```
 
+Create or configure the authorized portfolio owner account before accessing project management.
+
 ### 6. Start the Development Server
 
 ```bash
 composer run dev
 ```
 
-Open the application in your browser at:
+Open the application in your browser:
 
 `http://127.0.0.1:8000`
 
 ## Demo Owner Account
 
-- **Owner Email:** cherrymaeisawesom@gmail.com
-- **Password:** Create or configure the demo password locally.
+- **Owner Email:** cherrymaeisawesome@gmail.com
+- **Password:** Configure the demo password locally.
 
-Only the authorized portfolio owner should have access to project management functions.
+For security, the demo password is not published in this repository.
+
+Only the authorized portfolio owner can access project management functions.
 
 ## Browser Testing
 
-The following checks should be performed before submission:
+The following functionality has been tested:
 
-- [ ] Portfolio displays correctly on desktop.
-- [ ] Portfolio displays correctly on mobile.
-- [ ] Navigation links go to the correct sections.
-- [ ] Owner can sign in.
-- [ ] Signed-out visitors cannot access project management.
-- [ ] Non-owner accounts cannot manage projects.
-- [ ] Owner can add, edit, and delete projects.
-- [ ] Project changes appear on the public portfolio.
-- [ ] Invalid project submissions display validation errors.
+- [x] Portfolio displays correctly on desktop.
+- [x] Portfolio displays correctly on mobile.
+- [x] Navigation links navigate to the correct sections.
+- [x] Owner can sign in.
+- [x] Signed-out visitors are redirected to sign in.
+- [x] Non-owner accounts are denied access to project management.
+- [x] Owner can add, edit, and delete projects.
+- [x] Project changes appear on the public portfolio.
+- [x] Invalid project submissions display validation errors.
+- [x] FormKit is integrated into the Create and Edit project forms.
 
 ## Screenshots and Demonstration
 
-Screenshots of the portfolio, admin dashboard, and project management functions will be added here.
+Screenshots of the following features will be included:
 
-A video demonstration will also be provided to show the implementation and functionality of the system.
+- Public portfolio homepage
+- About, Skills, and Education sections
+- Manage Projects dashboard
+- Add Project form
+- Edit Project form
+- Project validation
+
+A video demonstration will also be provided, showing the implementation of a feature from backend to frontend and a walkthrough of the completed application.
+
+**Video Demonstration:** [Insert video link]
 
 ## Repository
 
